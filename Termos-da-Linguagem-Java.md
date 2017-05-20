@@ -1,1 +1,1 @@
-### **> _Glossário do Soujava. Seja bem vindo!_**
+1. O que é o Glossário de termos do Java
