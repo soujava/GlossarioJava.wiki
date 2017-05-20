@@ -1,1 +1,1 @@
-### ### Glossário do Soujava. Seja bem vindo!
+> _Glossário do Soujava. Seja bem vindo!_
